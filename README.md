@@ -1,11 +1,9 @@
-## WebOS , orezOSv 
+## WebOS , orezOS
 *My attempt at creating my own web OS.*
 
-You can essentially just open the 'notes' app, move it around and close it.
-It is not finished, yet. I will keep on updating though.
+## what is there?
 
-
-
+when you open the webOS there will be login screen(don't worry no password is needed). then when you log in you can use the notes app to note something(it won't disappear when you refresh) or maybe use the calculator calendar or weather app.
 
 ## why build a webOS
 
@@ -18,6 +16,9 @@ Now i think i just do it for fun(if i already have an idea of what to do) otherw
 - Desktop-style interface
 - Draggable and interactive windows
 - Working calculator
+- Weather app
+- Calendar
+- Notes app
 - Runs directly in the browser
 
 ## How does it look
