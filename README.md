@@ -23,9 +23,9 @@ Now i think i just do it for fun(if i already have an idea of what to do) otherw
 
 ## How does it look
 
-![example](./1.png)  ![example](./2.png)
+![example](./3.png)  ![example](./5.png)
 
-![fullscrean](./4.png)
+![fullscrean](./8.png)
 
 ## Lenguages
 
