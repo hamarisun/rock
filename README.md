@@ -23,9 +23,10 @@ Now i think i just do it for fun(if i already have an idea of what to do) otherw
 
 ## How does it look
 
-![example](./3.png)  ![example](./5.png)
+![loginScreen](./3.png)  
 
-![fullscrean](./8.png)
+![homeScreen](./5.png)
+
 
 ## Lenguages
 
