@@ -23,9 +23,9 @@ Now i think i just do it for fun(if i already have an idea of what to do) otherw
 
 ## How does it look
 
-![loginScreen](./3.png)  
-
 ![homeScreen](./5.png)
+
+![loginScreen](./3.png)  
 
 
 ## Lenguages
